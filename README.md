@@ -1,5 +1,7 @@
 # חוט בחושך · A Thread in the Dark
 
+**[▶ לשחק / Play: threadark.giamat13.com](https://threadark.giamat13.com)**
+
 <div dir="rtl">
 
 משחק התגנבות בגוף ראשון בלבירינת של המינוטאור. חושך מוחלט: רואים רק מה שההד מחזיר, והמינוטאור שומע הכל.
